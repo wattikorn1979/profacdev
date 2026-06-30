@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="PROFAC DEVELOPMENT CO., LTD. - จัดจำหน่าย Parker Hydraulic & Pneumatic Components และสินค้าอุตสาหกรรมทุกประเภท หาของให้ทั่วโลก">
+<meta name="keywords" content="Parker, Hydraulic, Pneumatic, PROFAC, วาล์วไฮดรอลิก, ปั๊มไฮดรอลิก, อุปกรณ์นิวเมติก, Rexnord, Cabur, Elco, Cleco, Delixi, Kracht, Wieland">
+<title>PROFAC DEVELOPMENT CO., LTD. - จัดจำหน่าย Parker & สินค้าอุตสาหกรรม</title>
+
+<style>
+  :root {
+    --navy: #0a1628;
+    --blue: #0d47a1;
+    --blue-mid: #1565c0;
+    --accent: #e65100;
+    --accent2: #ffa000;
+    --light: #e8f0fe;
+    --gray: #f5f5f5;
+    --text: #1a1a2e;
+    --muted: #546e7a;
+    --white: #ffffff;
+    --border: #cfd8dc;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ─── NAV ─── */
+  nav {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,.4);
+  }
+  .nav-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .nav-logo-icon {
+    width: 36px; height: 36px;
+    background: linear-gradient(135deg, #1565c0, #0d47a1);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 13px; color: white; letter-spacing: -1px;
+  }
+  .nav-logo span { color: white; font-weight: 700; font-size: 16px; }
+  .nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+  .nav-links a {
+    color: rgba(255,255,255,.85);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+    transition: background .2s;
+  }
+  .nav-links a:hover { background: rgba(255,255,255,.15); color: white; }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: linear-gradient(135deg, var(--navy) 0%, #0d3b7a 60%, #1565c0 100%);
+    color: white;
+    padding: 70px 20px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: rgba(255,255,255,.04);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 260px; height: 260px;
+    border-radius: 50%;
+    background: rgba(230,81,0,.12);
+  }
+  .hero-inner { max-width: 860px; margin: auto; position: relative; z-index: 1; }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,160,0,.2);
+    border: 1px solid rgba(255,160,0,.5);
+    color: var(--accent2);
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    font-size: clamp(26px, 5vw, 52px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+  .hero h1 span { color: var(--accent2); }
+  .hero-sub {
+    font-size: clamp(15px, 2.5vw, 20px);
+    opacity: .85;
+    margin-bottom: 6px;
+  }
+  .hero-en {
+    font-size: 14px;
+    opacity: .6;
+    margin-bottom: 28px;
+  }
+  .hero-desc {
+    font-size: 15px;
+    opacity: .8;
+    max-width: 600px;
+    margin: 0 auto 32px;
+  }
+  .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform .15s, box-shadow .15s;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  .btn-primary { background: var(--accent); color: white; }
+  .btn-secondary { background: rgba(255,255,255,.15); color: white; border: 1px solid rgba(255,255,255,.4); }
+  .btn-line { background: #06c755; color: white; }
+  .btn-white { background: white; color: var(--blue); }
+
+  /* ─── PARKER HIGHLIGHT ─── */
+  .parker-section {
+    background: linear-gradient(90deg, #002b5c, #0d47a1);
+    color: white;
+    padding: 40px 20px;
+  }
+  .parker-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  @media(max-width:768px) { .parker-inner { grid-template-columns: 1fr; } }
+  .parker-logo-box { text-align: center; }
+  .parker-logo-text {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: -1px;
+    color: white;
+    font-style: italic;
+  }
+  .parker-logo-sub { font-size: 11px; letter-spacing: 2px; opacity: .7; margin-top: 4px; }
+  .parker-middle h2 { font-size: 22px; font-weight: 800; margin-bottom: 6px; }
+  .parker-middle p { font-size: 13px; opacity: .75; }
+  .parker-checks { list-style: none; }
+  .parker-checks li {
+    font-size: 13px;
+    padding: 5px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .parker-checks li::before { content: '✓'; color: var(--accent2); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+  /* ─── SECTION ─── */
+  section { padding: 60px 20px; }
+  .section-inner { max-width: 1200px; margin: auto; }
+  .section-title {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .section-title h2 {
+    font-size: clamp(22px, 4vw, 32px);
+    font-weight: 800;
+    color: var(--navy);
+  }
+  .section-title p { color: var(--muted); margin-top: 6px; font-size: 14px; }
+  .section-title .line {
+    width: 50px; height: 4px;
+    background: var(--accent);
+    border-radius: 2px;
+    margin: 12px auto 0;
+  }
+
+  /* ─── SERVICES ─── */
+  #services { background: var(--gray); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .service-card {
+    background: white;
+    border-radius: 10px;
+    padding: 28px 22px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06);
+    transition: transform .2s, box-shadow .2s;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+  .service-icon {
+    font-size: 38px;
+    margin-bottom: 14px;
+    display: block;
+  }
+  .service-card h3 { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .service-card p { font-size: 13px; color: var(--muted); }
+
+  /* ─── PARKER PRODUCTS ─── */
+  .parker-products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+  }
+  .parker-prod-card {
+    border: 2px solid var(--border);
+    border-radius: 10px;
+    padding: 22px 16px;
+    text-align: center;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .parker-prod-card:hover {
+    border-color: var(--blue);
+    box-shadow: 0 4px 16px rgba(13,71,161,.15);
+  }
+  .parker-prod-card .icon { font-size: 30px; margin-bottom: 10px; display: block; }
+  .parker-prod-card h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+  .parker-prod-card p { font-size: 12px; color: var(--muted); }
+
+  /* ─── BRAND PARTNERS ─── */
+  #brands { background: var(--light); }
+  .brands-group { margin-bottom: 36px; }
+  .brands-group h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--blue);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--blue-mid);
+    display: inline-block;
+  }
+  .brand-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+  .brand-tag {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    box-shadow: 0 1px 4px rgba(0,0,0,.06);
+    transition: background .15s, color .15s;
+  }
+  .brand-tag:hover { background: var(--blue); color: white; }
+
+  /* ─── PRODUCTS ─── */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  .product-card {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    padding: 22px;
+    transition: box-shadow .2s;
+  }
+  .product-card:hover { box-shadow: 0 6px 20px rgba(0,0,0,.1); }
+  .product-brand {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--accent);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .product-card h4 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+  .product-card p { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+  .product-inquiry {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--blue);
+    border: 1px solid var(--blue);
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: background .15s, color .15s;
+  }
+  .product-inquiry:hover { background: var(--blue); color: white; }
+
+  /* ─── CTA ─── */
+  .cta-section {
+    background: linear-gradient(135deg, var(--navy), var(--blue-mid));
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+  }
+  .cta-section h2 { font-size: clamp(22px, 4vw, 36px); font-weight: 800; margin-bottom: 12px; }
+  .cta-section p { font-size: 15px; opacity: .8; max-width: 600px; margin: 0 auto 32px; }
+
+  /* ─── CONTACT ─── */
+  #contact { background: var(--gray); }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  @media(max-width:640px) { .contact-grid { grid-template-columns: 1fr; } }
+  .contact-item { display: flex; gap: 14px; margin-bottom: 20px; align-items: flex-start; }
+  .contact-icon {
+    width: 40px; height: 40px; flex-shrink: 0;
+    background: var(--blue);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px;
+    color: white;
+  }
+  .contact-item h4 { font-size: 13px; font-weight: 700; color: var(--muted); margin-bottom: 2px; }
+  .contact-item p, .contact-item a { font-size: 15px; color: var(--text); }
+  .contact-item a:hover { color: var(--blue); }
+  .contact-card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 16px rgba(0,0,0,.08);
+  }
+
+  .vcard {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    border: 2px solid var(--blue);
+    text-align: center;
+  }
+  .vcard-name { font-size: 22px; font-weight: 800; color: var(--navy); margin-bottom: 4px; }
+  .vcard-name-th { font-size: 15px; color: var(--muted); margin-bottom: 8px; }
+  .vcard-title {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  .vcard-line {
+    background: #06c755;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    cursor: pointer;
+    transition: opacity .15s;
+  }
+  .vcard-line:hover { opacity: .85; }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--navy);
+    color: rgba(255,255,255,.6);
+    text-align: center;
+    padding: 28px 20px;
+    font-size: 13px;
+  }
+  footer strong { color: white; }
+  footer .tax { margin-top: 6px; font-size: 11px; }
+
+  /* ─── GUARANTEE STRIP ─── */
+  .guarantee-strip {
+    background: var(--accent);
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+  }
+  .guarantee-inner {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+  .guarantee-item { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="nav-logo-icon">PF</div>
+      <span>PROFAC DEVELOPMENT</span>
+    </div>
+    <div class="nav-links">
+      <a href="#services">บริการ</a>
+      <a href="#parker">Parker</a>
+      <a href="#products">สินค้า</a>
+      <a href="#brands">แบรนด์</a>
+      <a href="#contact">ติดต่อ</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">🌏 Global Sourcing • นำเข้าจากทั่วโลก</div>
+    <h1>PROFAC<br><span>DEVELOPMENT</span></h1>
+    <p class="hero-sub">บริษัท โปรแฟค เดเวลลอปเม้นท์ จำกัด</p>
+    <p class="hero-en">Industrial Parts & Machinery Specialist</p>
+    <p class="hero-desc">ตัวแทนจำหน่าย Parker Hydraulic & Pneumatic อย่างเป็นทางการ<br>พร้อมจัดหาสินค้าอุตสาหกรรมทุกชนิดจากทั่วโลก ตรงรุ่น มีรับประกัน</p>
+    <div class="hero-btns">
+      <a href="tel:081-755-2006" class="btn btn-primary">📞 081-755-2006</a>
+      <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="btn btn-line">💬 Line: wattikorn</a>
+      <a href="mailto:wattikorn.1979@gmail.com" class="btn btn-secondary">✉️ ส่ง Inquiry</a>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE STRIP -->
+<div class="guarantee-strip">
+  <div class="guarantee-inner">
+    <div class="guarantee-item">🏆 สินค้าคุณภาพมาตรฐานสากล</div>
+    <div class="guarantee-item">🌐 นำเข้าจากผู้ผลิตโดยตรง</div>
+    <div class="guarantee-item">✅ ของแท้ 100% เชื่อถือได้</div>
+    <div class="guarantee-item">🚚 บริการให้คำปรึกษาโดยผู้เชี่ยวชาญ</div>
+  </div>
+</div>
+
+<!-- PARKER HIGHLIGHT -->
+<div class="parker-section" id="parker">
+  <div class="parker-inner">
+    <div class="parker-logo-box">
+      <div class="parker-logo-text">Parker</div>
+      <div class="parker-logo-sub">ENGINEERING YOUR SUCCESS.</div>
+    </div>
+    <div class="parker-middle">
+      <h2>ตัวแทนจำหน่าย Parker<br>Hydraulic & Pneumatic</h2>
+      <p>แบรนด์ชั้นนำระดับโลก สำหรับระบบไฮดรอลิกและนิวแมติก</p>
+    </div>
+    <ul class="parker-checks">
+      <li>จัดจำหน่ายอะไหล่ตามรุ่น ตาม Part Number</li>
+      <li>อะไหล่หายาก ทุกรุ่น หาเทียบให้แทน</li>
+      <li>พร้อมบริการประสานงานนำเข้าจากผู้ผลิตโดยตรง</li>
+      <li>มีใบรับประกันสินค้าแท้ทุกชิ้น</li>
+    </ul>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-title">
+      <h2>บริการของเรา Our Services</h2>
+      <p>Comprehensive industrial procurement services</p>
+      <div class="line"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">🔍</span>
+        <h3>Global Sourcing</h3>
+        <p>บริการจัดหาสินค้าอุตสาหกรรม อะไหล่หายากจากทั่วโลก ตรงรุ่น ตรงยี่ห้อ</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🔧</span>
+        <h3>ของตกรุ่น ถามได้เลย</h3>
+        <p>สินค้าเลิกผลิต ตกรุ่น ไม่มีขาย — เรายังหาได้ หรือหาของเทียบทดแทน</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🏷️</span>
+        <h3>หาตาม Part Number</h3>
+        <p>แจ้ง Part Number มา เราจัดหาให้ได้ ทุกแบรนด์ ทุกรุ่น ทุกประเทศ</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">✅</span>
+        <h3>มั่นใจได้ มีรับประกัน</h3>
+        <p>สินค้าแท้ 100% จัดหาได้ตรงรุ่น ตรงยี่ห้อ พร้อมใบรับประกัน</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">📋</span>
+        <h3>ออกใบกำกับ VAT</h3>
+        <p>ลูกค้าขอ VAT ออกได้ผ่านบริษัท Profac Development Co., Ltd.</p>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🌐</span>
+        <h3>นำเข้าจากผู้ผลิตโดยตรง</h3>
+        <p>ประสานงานนำเข้าสินค้าอุตสาหกรรมจากผู้ผลิตทั่วโลกโดยตรง</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARKER PRODUCTS -->
+<section style="background:white; padding:60px 20px;">
+  <div class="section-inner">
+    <div class="section-title">
+      <h2>Parker Products ที่เราจำหน่าย</h2>
+      <p>Hydraulic & Pneumatic Components — ครบครัน ตรงรุ่น</p>
+      <div class="line"></div>
+    </div>
+    <div class="parker-products-grid">
+      <div class="parker-prod-card">
+        <span class="icon">🔵</span>
+        <h4>Hydraulic Valve</h4>
+        <p>วาล์วไฮดรอลิก</p>
+      </div>
+      <div class="parker-prod-card">
+        <span class="icon">⚙️</span>
+        <h4>Hydraulic Pump</h4>
+        <p>ปั๊มไฮดรอลิก</p>
+      </div>
+      <div class="parker-prod-card">
+        <span class="icon">💨</span>
+        <h4>Pneumatic Components</h4>
+        <p>อุปกรณ์นิวแมติก</p>
+      </div>
+      <div class="parker-prod-card">
+        <span class="icon">🔩</span>
+        <h4>Filtration System</h4>
+        <p>ระบบกรอง</p>
+      </div>
+      <div class="parker-prod-card">
+        <span class="icon">🔌</span>
+        <h4>Hose & Fittings</h4>
+        <p>สายไฮดรอลิกและข้อต่อ</p>
+      </div>
+      <div class="parker-prod-card">
+        <span class="icon">🛢️</span>
+        <h4>Seals & O-Rings</h4>
+        <p>ซีลและโอริง</p>
+      </div>
+      <div class="parker-prod-card">
+        <span class="icon">🎛️</span>
+        <h4>Cylinders</h4>
+        <p>กระบอกลม/กระบอกน้ำมัน</p>
+      </div>
+      <div class="parker-prod-card">
+        <span class="icon">📦</span>
+        <h4>หาอะไหล่ตามรุ่น</h4>
+        <p>ตาม Part Number ทุกชิ้น</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="section-inner">
+    <div class="section-title">
+      <h2>แบรนด์ที่เราจำหน่าย Brands We Supply</h2>
+      <p>สอบถามได้ทุกแบรนด์ทุกผู้ผลิต • หาเทียบสินค้าทดแทนให้ได้</p>
+      <div class="line"></div>
+    </div>
+
+    <div class="brands-group">
+      <h3>🔵 Hydraulic & Pneumatic</h3>
+      <div class="brand-tags">
+        <span class="brand-tag">Parker</span>
+        <span class="brand-tag">Bosch Rexroth</span>
+        <span class="brand-tag">Yuken</span>
+        <span class="brand-tag">SMC</span>
+        <span class="brand-tag">Festo</span>
+        <span class="brand-tag">Kracht</span>
+        <span class="brand-tag">Oilgear</span>
+        <span class="brand-tag">Aron Valve</span>
+        <span class="brand-tag">Wada Valve</span>
+        <span class="brand-tag">Kaneko Valve</span>
+        <span class="brand-tag">Hycontrol</span>
+        <span class="brand-tag">Honda Kiko</span>
+      </div>
+    </div>
+
+    <div class="brands-group">
+      <h3>⚡ Electrical & Control</h3>
+      <div class="brand-tags">
+        <span class="brand-tag">Delixi</span>
+        <span class="brand-tag">Wieland</span>
+        <span class="brand-tag">Cabur</span>
+        <span class="brand-tag">Elco</span>
+        <span class="brand-tag">Siemens</span>
+        <span class="brand-tag">ABB</span>
+        <span class="brand-tag">Schneider</span>
+        <span class="brand-tag">Omron</span>
+        <span class="brand-tag">Mitsubishi</span>
+        <span class="brand-tag">AEG</span>
+        <span class="brand-tag">Ametek</span>
+      </div>
+    </div>
+
+    <div class="brands-group">
+      <h3>⚙️ Power Transmission & Industrial</h3>
+      <div class="brand-tags">
+        <span class="brand-tag">Rexnord</span>
+        <span class="brand-tag">Sinfonia</span>
+        <span class="brand-tag">Ogura</span>
+        <span class="brand-tag">Exen</span>
+        <span class="brand-tag">Novotechnik</span>
+        <span class="brand-tag">Kanetsu</span>
+        <span class="brand-tag">Showa Giken</span>
+        <span class="brand-tag">KJC</span>
+        <span class="brand-tag">Sankyo Seisakusho</span>
+        <span class="brand-tag">IME Corp.</span>
+        <span class="brand-tag">Cleco Tools</span>
+      </div>
+    </div>
+
+    <div class="brands-group">
+      <h3>🌡️ Instruments & Measurement</h3>
+      <div class="brand-tags">
+        <span class="brand-tag">Ravioli</span>
+        <span class="brand-tag">Italohm</span>
+        <span class="brand-tag">Watanabe Electric</span>
+        <span class="brand-tag">Toyo Denki Seizo</span>
+        <span class="brand-tag">Jia Cheng Motor</span>
+        <span class="brand-tag">Ishii</span>
+        <span class="brand-tag">Keyence</span>
+        <span class="brand-tag">Yokogawa</span>
+      </div>
+    </div>
+
+    <div class="brands-group">
+      <h3>🔩 Cutting Tools & Materials</h3>
+      <div class="brand-tags">
+        <span class="brand-tag">ใบเลื่อย HSS</span>
+        <span class="brand-tag">SKF</span>
+        <span class="brand-tag">NSK</span>
+        <span class="brand-tag">NTN</span>
+        <span class="brand-tag">Tsubaki</span>
+        <span class="brand-tag">NOK</span>
+        <span class="brand-tag">PTFE / Engineering Plastics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" style="background:white;">
+  <div class="section-inner">
+    <div class="section-title">
+      <h2>🏭 ตัวอย่างสินค้า Product Samples</h2>
+      <p>สอบถามได้ทุกรุ่น ทุกแบรนด์ — ถามได้เลย ไม่มีค่าใช้จ่าย</p>
+      <div class="line"></div>
+    </div>
+    <div class="products-grid">
+
+      <div class="product-card">
+        <div class="product-brand">Parker</div>
+        <h4>Hydraulic Valve / วาล์วไฮดรอลิก</h4>
+        <p>ทุกรุ่น ทุก Part Number — วาล์วควบคุม, วาล์วปรับแรงดัน, โซลินอยด์วาล์ว</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">Parker</div>
+        <h4>Hydraulic Pump / ปั๊มไฮดรอลิก</h4>
+        <p>Gear Pump, Vane Pump, Piston Pump ทุกรุ่น ตาม Part Number</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">Parker</div>
+        <h4>Hose & Fittings / สายและข้อต่อ</h4>
+        <p>สายไฮดรอลิก SAE 100R, ข้อต่อ JIC, BSP, NPT ทุกขนาด</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">Kracht</div>
+        <h4>Gear Pump & Flow Meter</h4>
+        <p>KF Series, Transfer Gear Pump, Flow Meters ทุกรุ่น</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">Delixi</div>
+        <h4>MCB, Contactors / อุปกรณ์ไฟฟ้า</h4>
+        <p>Electrical Equipment, MCB, Contactors, Circuit Breakers</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">Wieland</div>
+        <h4>Electric Connectors / Terminal Blocks</h4>
+        <p>Wieland Electric Connectors, Terminal Blocks ทุกรุ่น</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">Rexnord</div>
+        <h4>Couplings, Chain, Conveyor</h4>
+        <p>Couplings, Chain, Conveyor Components ทุกรุ่น</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">Sinfonia / Ogura</div>
+        <h4>Vibratory Feeders / Clutches</h4>
+        <p>Vibratory Feeders, Linear Feeders, Clutches, Brakes, Magnetic Powders</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 สอบถาม LINE</a>
+      </div>
+
+      <div class="product-card">
+        <div class="product-brand">ทุกแบรนด์</div>
+        <h4>หาอะไหล่ตาม Part Number</h4>
+        <p>แจ้ง Part Number มา เราหาให้ได้ทุกรุ่น ทุกแบรนด์ จากทั่วโลก</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="product-inquiry">💬 ส่ง Part Number</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-section">
+  <h2>🔍 หาของไม่เจอ? ถามเราก่อนเลย!</h2>
+  <p>ไม่ว่าจะเป็นสินค้าตกรุ่น หายาก หรือต้องการตรงรุ่น — ทีมงาน Profac พร้อมจัดหาให้ทั่วโลก</p>
+  <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+    <a href="tel:081-755-2006" class="btn btn-white">📞 081-755-2006</a>
+    <a href="tel:082-440-2506" class="btn btn-secondary">📞 082-440-2506</a>
+    <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="btn btn-line">💬 Line: wattikorn</a>
+    <a href="mailto:wattikorn.1979@gmail.com" class="btn btn-secondary">✉️ Email Inquiry</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-title">
+      <h2>ติดต่อเรา Contact Us</h2>
+      <p>กรุณาส่ง Inquiry พร้อมรายละเอียดสินค้าที่ต้องการ</p>
+      <div class="line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>เบอร์มือถือ</h4>
+            <p><a href="tel:081-755-2006">081-755-2006</a></p>
+            <p><a href="tel:082-440-2506">082-440-2506</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:wattikorn.1979@gmail.com">wattikorn.1979@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>ที่อยู่บริษัท</h4>
+            <p>33/89 Soi 4 The connect 15, Chaloemprakiet rama9 87 Rd.,<br>Prawet, Prawet, Bangkok 10250</p>
+            <p style="margin-top:6px;font-size:13px;color:var(--muted)">33/89 ซ.4 เดอะคอนเน็ค 15 ซอยเฉลิมพระเกียรติ ร.9 87<br>แขวง/เขตประเวศ กรุงเทพฯ 10250</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="vcard">
+        <div class="vcard-name">Wattikorn Tantikulpaiboon</div>
+        <div class="vcard-name-th">วัทธิกร ต้นติกุลไพบูลย์</div>
+        <div class="vcard-title">Sales Engineer</div>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:12px;">คุณเอก • ผู้เชี่ยวชาญด้านสินค้าอุตสาหกรรม</p>
+        <a href="https://line.me/ti/p/~wattikorn" target="_blank" class="vcard-line">
+          💬 Line ID: wattikorn
+        </a>
+        <div style="margin-top:16px;">
+          <a href="https://www.facebook.com/siamglobalsourcing/" target="_blank" style="font-size:13px;color:var(--blue);">
+            🔗 Facebook: Siam Global Sourcing
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <strong>PROFAC DEVELOPMENT CO., LTD.</strong><br>
+  บริษัท โปรแฟค เดเวลลอปเม้นท์ จำกัด
+  <div class="tax">TAX ID: 0105559101477</div>
+  <div style="margin-top:10px;font-size:11px;">
+    © 2025 Profac Development Co., Ltd. All rights reserved. |
+    ตัวแทนจำหน่าย Parker Hydraulic & Pneumatic | สินค้าอุตสาหกรรมทุกชนิด
+  </div>
+</footer>
+
+</body>
+</html>
